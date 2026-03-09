@@ -1,0 +1,7 @@
+{
+  "name": "NaturaStore - Gestión Integral",
+  "description": "Sistema de administración para tiendas naturistas con POS, integración de balanza, inventario por peso/unidad y gestión de lotes.",
+  "requestFramePermissions": [
+    "serial"
+  ]
+}
